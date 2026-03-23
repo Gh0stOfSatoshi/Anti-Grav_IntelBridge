@@ -1,0 +1,83 @@
+{
+  "status": "synced",
+  "videos_analyzed": {
+    "history": 20,
+    "likes": 30,
+    "subscriptions": 30
+  },
+  "profile_summary": {
+    "top_topics": [
+      {
+        "topic": "business",
+        "weight": 9.86
+      },
+      {
+        "topic": "science",
+        "weight": 9.59
+      },
+      {
+        "topic": "finance",
+        "weight": 9.54
+      },
+      {
+        "topic": "lifestyle",
+        "weight": 9.07
+      },
+      {
+        "topic": "art",
+        "weight": 8.82
+      }
+    ],
+    "top_creators": [
+      {
+        "creator": "History of Everything Podcast",
+        "affinity": 23.28
+      },
+      {
+        "creator": "Into the Fog with Peter Laws",
+        "affinity": 20.36
+      },
+      {
+        "creator": "The Legend Investor",
+        "affinity": 15.36
+      },
+      {
+        "creator": "Nightmare Fuel",
+        "affinity": 14.31
+      },
+      {
+        "creator": "Wanderloots",
+        "affinity": 14.27
+      }
+    ],
+    "top_clusters": [
+      {
+        "cluster": "Learning & Tech",
+        "score": 26.01
+      },
+      {
+        "cluster": "Entertainment",
+        "score": 25.1
+      },
+      {
+        "cluster": "Money & Business",
+        "score": 19.4
+      },
+      {
+        "cluster": "General",
+        "score": 16.95
+      },
+      {
+        "cluster": "Lifestyle",
+        "score": 16.19
+      }
+    ],
+    "behavior_overview": {
+      "total_videos_analyzed": 39,
+      "unique_topics": 12,
+      "unique_creators": 61,
+      "last_sync": "2026-03-20T20:17:50.420588",
+      "profile_age": "2025-11-24T23:42:15.806946"
+    }
+  }
+}

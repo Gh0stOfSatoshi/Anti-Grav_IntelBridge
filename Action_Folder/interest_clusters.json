@@ -1,0 +1,20 @@
+{
+  "status": "simulated",
+  "clusters": [
+    {
+      "name": "Agentic Workflows",
+      "weight": 0.85,
+      "videos_matched": 15
+    },
+    {
+      "name": "Mamba Architectures",
+      "weight": 0.72,
+      "videos_matched": 8
+    },
+    {
+      "name": "Alternative Entrepreneurship",
+      "weight": 0.9,
+      "videos_matched": 22
+    }
+  ]
+}
